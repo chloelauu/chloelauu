@@ -1,56 +1,96 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f9a8d4,100:a78bfa&height=170&section=header&text=Hi,%20I'm%20Chloe!&fontSize=46&fontColor=ffffff&animation=fadeIn" alt="Hi, I'm Chloe!" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8fb1,100:7c6cf2&height=190&section=header&text=Chloe%20Lau&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Gameplay%20%C2%B7%20Tools%20%C2%B7%20UI%20Programming&descSize=18&descAlignY=58&animation=fadeIn" alt="Chloe Lau" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=C4B5FD&center=true&vCenter=true&width=520&lines=Game+developer+in+training;Gameplay+%C2%B7+Tools+%C2%B7+UI+programming;Looking+for+an+internship+(May+2027+-+Apr+2028)" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1200&color=FF8FB1&center=true&vCenter=true&width=600&lines=PRESS+START+TO+CONTINUE;LOADING+GAMES%2C+TOOLS+AND+WEB+APPS...;NOW+LOOKING+FOR+AN+INTERNSHIP" alt="Press start" />
 </p>
-
-I'm a Computer Science student at **SIT with DigiPen**, specialising in Interactive Media and Game Development.
-I make games, tools and web apps, and I'm happiest building gameplay, UI and the systems behind them.
-
-**› Looking for:** an internship in Singapore, **May 2027 – Apr 2028** (IWSP), on a game or software team.
 
 ---
 
-### › Currently
+<img src="pixel-cat.svg" align="right" width="190" alt="Pixel cat" />
 
-- Building the reaction editor for a browser 3D museum builder with a 7-person team (React, TypeScript, Three.js)
+### › START : About me
+
+Computer Science student at **SIT with DigiPen** (Interactive Media and Game Development).
+I make games, tools and web apps, and I'm happiest building gameplay, UI and the systems behind them.
+
+**› Current quest:** an internship in Singapore, **May 2027 – Apr 2028** (IWSP), on a game or software team.
+
+**› In progress:**
+- Building the reaction editor for a browser 3D museum builder with a 7-person team
 - Practising algorithms on NeetCode
 
-### › Featured projects
+<br clear="right"/>
 
-| Project | What it is |
-|---|---|
-| [**Pulse Protocol**](https://github.com/chloelauu/Pulse-Protocol) | Turn-based rhythm combat game on our own C++ engine. I built the prefab system and input manager, and was Product Manager of the 8-person team. |
-| [**Rolling Rush**](https://github.com/chloelauu/Rolling_Rush) | 3D Unity dodging game with data-driven levels and a custom fog shader. [Play it in your browser](https://chloludev.itch.io/rolling-rush). |
-| [**GuildUp!**](https://github.com/chloelauu/web-guildup) | Gamified team task manager with real-time multiplayer. Hackathon finalist. [Live demo](https://guildup.netlify.app). |
-| [**Account & License Audit**](https://github.com/chloelauu/account-license-audit) | Python tool that flags inactive accounts, duplicates and wasted licences, with charts. |
+---
 
-### › Toolkit
+### › LEVEL SELECT : Projects
 
-![C++](https://img.shields.io/badge/C++-a78bfa?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-a78bfa?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-a78bfa?style=for-the-badge&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-a78bfa?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-a78bfa?style=for-the-badge&logo=python&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-f9a8d4?style=for-the-badge&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-f9a8d4?style=for-the-badge&logo=unrealengine&logoColor=white)
-![React](https://img.shields.io/badge/React-f9a8d4?style=for-the-badge&logo=react&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-f9a8d4?style=for-the-badge&logo=threedotjs&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-f9a8d4?style=for-the-badge&logo=opengl&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-f9a8d4?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f9a8d4?style=for-the-badge&logo=git&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/chloelauu/Pulse-Protocol"><img src="1_PulseProtocol.png" alt="Pulse Protocol" /></a>
+      <h3>LV 1 · Pulse Protocol</h3>
+      Turn-based rhythm combat game on our own C++ engine. I built the prefab system and input manager, and was Product Manager of the 8-person team.<br/><br/>
+      <code>C++</code> <code>OpenGL</code> <code>FMOD</code> <code>ImGui</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/chloelauu/Rolling_Rush"><img src="2_RollingRush.png" alt="Rolling Rush" /></a>
+      <h3>LV 2 · Rolling Rush</h3>
+      3D Unity dodging game with data-driven levels and a custom fog shader. <a href="https://chloludev.itch.io/rolling-rush">Play it in your browser</a>.<br/><br/>
+      <code>Unity</code> <code>C#</code> <code>Shaders</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/chloelauu/web-guildup"><img src="3_GuildUp.png" alt="GuildUp!" /></a>
+      <h3>LV 3 · GuildUp!</h3>
+      Gamified team task manager with real-time multiplayer. Hackathon finalist. <a href="https://guildup.netlify.app">Live demo</a>.<br/><br/>
+      <code>JavaScript</code> <code>Supabase</code> <code>WebSocket</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/chloelauu/account-license-audit"><img src="4_Audit.png" alt="Account and License Audit" /></a>
+      <h3>LV 4 · Account & License Audit</h3>
+      Python tool that flags inactive accounts, duplicates and wasted licences, with charts.<br/><br/>
+      <code>Python</code> <code>pandas</code> <code>Matplotlib</code>
+    </td>
+  </tr>
+</table>
 
-### › Stats
+---
+
+### › INVENTORY : Toolkit
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chloelauu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f9a8d4&icon_color=a78bfa&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chloelauu&layout=compact&hide_border=true&bg_color=0d1117&title_color=f9a8d4&text_color=c9d1d9" alt="Top languages" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,js,ts,py,unity,unreal,react,threejs,opengl,supabase,git,figma,blender&perline=7" alt="Toolkit" />
 </p>
 
-### › Find me
+---
 
-[Portfolio](https://chloe-gportfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/chloe-lau-rey-en) · [itch.io](https://chloludev.itch.io) · chloelau7@gmail.com
+### › PLAYER STATS
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a78bfa,100:f9a8d4&height=100&section=footer" width="100%" alt="" />
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=chloelauu&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chloelauu&bg_color=0d1117&color=ff8fb1&line=7c6cf2&point=ff8fb1&area=true&area_color=7c6cf2&hide_border=true&custom_title=Coding%20activity" alt="Activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/chloelauu/chloelauu/output/snake.svg" alt="Contribution snake" width="100%" />
+</p>
+
+---
+
+### › CONTINUE : Find me
+
+<p align="center">
+  <a href="https://chloe-gportfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-ff8fb1?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/chloe-lau-rey-en"><img src="https://img.shields.io/badge/LinkedIn-7c6cf2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://chloludev.itch.io"><img src="https://img.shields.io/badge/itch.io-ff8fb1?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
+  <a href="mailto:chloelau7@gmail.com"><img src="https://img.shields.io/badge/Email-7c6cf2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c6cf2,100:ff8fb1&height=100&section=footer" width="100%" alt="" />
