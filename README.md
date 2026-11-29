@@ -63,20 +63,12 @@ I make games, tools and web apps, and I'm happiest building gameplay, UI and the
 ### › INVENTORY : Toolkit
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,js,ts,py,unity,unreal,react,threejs,opengl,supabase,git,figma,blender&perline=7" alt="Toolkit" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,js,ts,py,unity,unreal,react,threejs,supabase,git,figma,blender&perline=7" alt="Toolkit" />
 </p>
 
 ---
 
 ### › PLAYER STATS
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=chloelauu&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chloelauu&bg_color=0d1117&color=ff8fb1&line=7c6cf2&point=ff8fb1&area=true&area_color=7c6cf2&hide_border=true&custom_title=Coding%20activity" alt="Activity graph" width="100%" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/chloelauu/chloelauu/output/snake.svg" alt="Contribution snake" width="100%" />
