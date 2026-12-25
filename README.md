@@ -66,6 +66,23 @@ I make games, tools and web apps, and I'm happiest building gameplay, UI and the
       <code>Python</code> <code>pandas</code> <code>Matplotlib</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/chloelauu/Seam-Carving-CPP"><img src="5_SeamCarver.png" alt="Seam Carver" /></a>
+      <h3>LV 5 · Seam Carver</h3>
+      Makes photos smaller by removing the pixels you'd miss least, instead of squashing everything.<br/>
+      🏆 <b>Runs live in the browser, 2× faster after optimising.</b><br/><br/>
+      <a href="https://chloelauu.github.io/Seam-Carving-CPP/"><img src="https://img.shields.io/badge/▶%20Live%20demo-ff8fb1?style=flat-square&logo=webassembly&logoColor=white" alt="Live demo" /></a><br/><br/>
+      <code>C++</code> <code>WebAssembly</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/chloelauu/Astral-Siege"><img src="6_AstralSiege.png" alt="Astral Siege" /></a>
+      <h3>LV 6 · Astral Siege</h3>
+      Space tower defence game where planets bend your shots. I built the audio and currency systems in a 5-person team.<br/>
+      🏆 <b>3 levels, playable on Windows.</b><br/><br/>
+      <code>C++</code> <code>Alpha Engine</code> <code>JSON</code>
+    </td>
+  </tr>
 </table>
 
 ---
