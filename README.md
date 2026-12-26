@@ -54,7 +54,7 @@ I make games, tools and web apps, and I'm happiest building gameplay, UI and the
       <a href="https://github.com/chloelauu/web-guildup"><img src="3_GuildUp.png" alt="GuildUp!" /></a>
       <h3>LV 3 · GuildUp!</h3>
       Gamified team task manager with real-time multiplayer.<br/>
-      🏆 <b>Hackathon finalist + Ant International Foundation Award.</b><br/><br/>
+      🏆 <b>Hackathon finalist: Top 5 for the Ant International Foundation Award.</b><br/><br/>
       <a href="https://guildup.netlify.app"><img src="https://img.shields.io/badge/▶%20Live%20demo-7c6cf2?style=flat-square&logo=netlify&logoColor=white" alt="Live demo" /></a><br/><br/>
       <code>JavaScript</code> <code>Supabase</code> <code>WebSocket</code>
     </td>
